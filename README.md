@@ -1,17 +1,70 @@
-# DSA with Python
+# 📘 Data Structures & Algorithms in Python
 
-This repo is my daily practice of Data Structures & Algorithms using Python.
+Welcome to my **DSA in Python** repository! 🚀
 
-## Structure
-- `problems/` → Problem notes (approach, complexity, edge cases)
-- `src/` → Python solutions
-- `templates/` → Starter code + notes template
-- `progress/` → Daily progress log
+This repo is my personal journey of learning and practicing **Data Structures & Algorithms** step by step, starting from the **fundamentals** to **advanced problem solving**.
 
-## Daily Routine
-1. Pick a problem.
-2. Copy `templates/problem-notes.md` → `problems/<topic>/<problem>.md`
-3. Copy `templates/template.py` → `src/<topic>/<problem>.py`
-4. Solve + update notes.
-5. Update `progress/daily-log.md`.
+---
 
+## 📂 Repository Structure
+
+```bash
+DSA-Python/
+│
+├── Arrays/
+├── Strings/
+├── LinkedList/
+├── Stacks/
+├── Queues/
+├── Trees/
+├── Graphs/
+├── Sorting/
+├── Searching/
+├── DynamicProgramming/
+└── README.md
+
+```
+
+Each folder will contain:
+- Python codes for related problems.
+- Notes, explanations, and approach.
+
+---
+
+## 🚦 How to Start
+
+1. **Fundamentals**
+   - Learn Python basics (loops, lists, dicts, functions, classes).
+   - Understand Time & Space Complexity (Big-O).
+
+2. **Basic Data Structures**
+   - Arrays, Strings, Linked List, Stack, Queue.
+
+3. **Advanced DS**
+   - Trees (Binary Tree, BST, AVL), Graphs, Hashing.
+
+4. **Algorithms**
+   - Searching, Sorting, Recursion, Backtracking.
+   - Greedy, Divide & Conquer, Dynamic Programming.
+
+5. **Problem Solving**
+   - Solve problems topic-wise.
+
+## ✅ Goals
+- Strengthen problem-solving skills.
+- Build a strong foundation in DSA.
+- Prepare for coding interviews.
+
+---
+
+## 📌 Resources
+- *Introduction to Algorithms* (CLRS)
+- *GeeksforGeeks* (Practice + Theory)
+- YouTube (CodeWithHarry, Striver, Abdul Bari)
+
+---
+
+## 📝 Author
+👤 Adonis Jeswin
+
+---
